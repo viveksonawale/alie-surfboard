@@ -1,6 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+<head><meta name="apple-mobile-web-app-title" content="Alie Surfboards" /></head>
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
