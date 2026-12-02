@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 560" fill="none">
+  <defs>
+    <linearGradient id="fishLeft" x1="40" y1="20" x2="110" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5CE8DC"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="fishRight" x1="110" y1="20" x2="180" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="110" cy="544" rx="46" ry="8" fill="#041633" opacity="0.16"/>
+  <path d="M110 22C154 74 182 184 176 312C171 420 148 504 136 534L110 500L84 534C72 504 49 420 44 312C38 184 66 74 110 22Z" fill="url(#fishRight)" stroke="#041633" stroke-width="3"/>
+  <path d="M110 22V500L84 534C72 504 49 420 44 312C38 184 66 74 110 22Z" fill="url(#fishLeft)"/>
+  <rect x="108.5" y="24" width="3" height="476" fill="#041633" opacity="0.85"/>
+  <circle cx="110" cy="360" r="14" fill="#041633" opacity="0.9"/>
+  <circle cx="110" cy="360" r="7" fill="#5CE8DC"/>
+</svg>

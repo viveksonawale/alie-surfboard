@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 560" fill="none">
+  <defs>
+    <linearGradient id="woodBody" x1="40" y1="20" x2="180" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9A066"/>
+      <stop offset="50%" stop-color="#B8763E"/>
+      <stop offset="100%" stop-color="#7D4B24"/>
+    </linearGradient>
+    <linearGradient id="woodStrip" x1="110" y1="20" x2="110" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D2A9"/>
+      <stop offset="100%" stop-color="#DFB17B"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="110" cy="544" rx="46" ry="8" fill="#041633" opacity="0.16"/>
+  <path d="M110 16C150 58 176 168 174 288C172 406 150 498 124 536C118 542 102 542 96 536C70 498 48 406 46 288C44 168 70 58 110 16Z" fill="url(#woodBody)" stroke="#4E2D13" stroke-width="3"/>
+  <path d="M110 16C125 60 132 168 131 288C130 406 122 498 116 536H104C98 498 90 406 89 288C88 168 95 60 110 16Z" fill="url(#woodStrip)"/>
+  <rect x="108" y="20" width="4" height="516" fill="#4E2D13" opacity="0.85"/>
+  <path d="M68 140C84 134 136 134 152 140" stroke="#4E2D13" stroke-width="2" opacity="0.35"/>
+  <path d="M60 280C82 272 138 272 160 280" stroke="#4E2D13" stroke-width="2" opacity="0.35"/>
+  <path d="M68 420C84 414 136 414 152 420" stroke="#4E2D13" stroke-width="2" opacity="0.35"/>
+</svg>

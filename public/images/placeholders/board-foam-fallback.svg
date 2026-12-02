@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 560" fill="none">
+  <defs>
+    <linearGradient id="foamBody" x1="0" y1="0" x2="220" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1684E5"/>
+      <stop offset="55%" stop-color="#0452A5"/>
+      <stop offset="100%" stop-color="#041633"/>
+    </linearGradient>
+    <linearGradient id="foamStripe" x1="110" y1="20" x2="110" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5CE8DC"/>
+      <stop offset="100%" stop-color="#14B8A8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="110" cy="544" rx="46" ry="8" fill="#041633" opacity="0.16"/>
+  <path d="M110 18C152 62 178 164 176 286C174 402 154 494 128 534C122 541 98 541 92 534C66 494 46 402 44 286C42 164 68 62 110 18Z" fill="url(#foamBody)" stroke="#041633" stroke-width="3"/>
+  <path d="M110 18C128 62 138 164 137 286C136 402 126 494 118 534H102C94 494 84 402 83 286C82 164 92 62 110 18Z" fill="url(#foamStripe)" opacity="0.9"/>
+  <rect x="108.5" y="24" width="3" height="510" rx="1.5" fill="#FFFFFF" opacity="0.8"/>
+  <path d="M52 170H168" stroke="#FFFFFF" stroke-width="10" stroke-linecap="butt" opacity="0.92"/>
+  <circle cx="110" cy="482" r="7" fill="#FFFFFF" opacity="0.85"/>
+</svg>

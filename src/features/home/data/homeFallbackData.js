@@ -1,0 +1,185 @@
+/**
+ * Structured fallback storefront data for the Home Page.
+ * Mirrors the expected Spring Boot API DTO shape so backend integration
+ * only swaps the data source in homeService.js.
+ */
+export const HOME_FALLBACK_DATA = {
+  heroSlides: [
+    {
+      id: "hero-1",
+      slug: "alie-reef-cruiser-7-6",
+      title: "ALIE REEF CRUISER",
+      subtitle: "7'6\" · FOAM SERIES · ALL-ROUND GLIDE",
+      description:
+        "High-buoyancy soft-top deck with reinforced twin stringers for effortless paddling and clean coastal turns.",
+      priceInr: 28500,
+      priceUsd: 345,
+      imageUrl: "/images/placeholders/board-foam-fallback.svg",
+      badge: "NEW",
+    },
+    {
+      id: "hero-2",
+      slug: "alie-paulownia-heirloom-9-0",
+      title: "PAULOWNIA HEIRLOOM",
+      subtitle: "9'0\" · WOODEN SERIES · HOLLOW TIMBER",
+      description:
+        "Chambered paulownia and cedar skin hand-shaped for timeless trim, natural flex, and generations of surf.",
+      priceInr: 64900,
+      priceUsd: 780,
+      imageUrl: "/images/placeholders/board-wooden-fallback.svg",
+      badge: "BEST SELLER",
+    },
+    {
+      id: "hero-3",
+      slug: "alie-monsoon-twin-fish-5-10",
+      title: "MONSOON TWIN FISH",
+      subtitle: "5'10\" · PERFORMANCE SERIES · SWALLOW TAIL",
+      description:
+        "Fast down-the-line speed and playful rail-to-rail flow built for tropical point breaks and beach swells.",
+      priceInr: 42000,
+      priceUsd: 510,
+      imageUrl: "/images/placeholders/board-fish-fallback.svg",
+      badge: null,
+    },
+  ],
+
+  boardTypeEntries: [
+    {
+      id: "foam",
+      index: "01",
+      title: "Foam Surfboards",
+      tagline: "Forgiving, buoyant & ready for every swell",
+      description:
+        "Engineered with impact-resistant IXPE decks and dual-stringer cores—built for progression, beach breaks, and pure fun.",
+      href: "/surfboards/foam",
+      ctaLabel: "Shop Foam Boards",
+      imageSrc: "/images/decorative/board-foam-entry.jpg",
+      imageAlt: "Alie Foam Surfboards resting on coastal sand",
+    },
+    {
+      id: "wooden",
+      index: "02",
+      title: "Wooden Surfboards",
+      tagline: "Hand-shaped hollow timber with timeless glide",
+      description:
+        "Crafted from sustainably sourced paulownia and cedar for effortless momentum, natural dampening, and heirloom beauty.",
+      href: "/surfboards/wooden",
+      ctaLabel: "Shop Wooden Boards",
+      imageSrc: "/images/decorative/board-wooden-entry.jpg",
+      imageAlt: "Handcrafted Alie Wooden Surfboard overlooking the ocean",
+    },
+  ],
+
+  featuredBoards: [
+    {
+      id: "feat-1",
+      slug: "alie-reef-cruiser-7-6",
+      category: "FOAMBOARDS",
+      name: "Reef Cruiser 7'6\"",
+      priceInr: 28500,
+      priceUsd: 345,
+      imageUrl: "/images/placeholders/board-foam-fallback.svg",
+      badge: "NEW",
+    },
+    {
+      id: "feat-2",
+      slug: "alie-paulownia-heirloom-9-0",
+      category: "WOODEN",
+      name: "Paulownia Heirloom 9'0\"",
+      priceInr: 64900,
+      priceUsd: 780,
+      imageUrl: "/images/placeholders/board-wooden-fallback.svg",
+      badge: "BEST SELLER",
+    },
+    {
+      id: "feat-3",
+      slug: "alie-monsoon-twin-fish-5-10",
+      category: "FISHBOARDS",
+      name: "Monsoon Twin Fish 5'10\"",
+      priceInr: 42000,
+      priceUsd: 510,
+      imageUrl: "/images/placeholders/board-fish-fallback.svg",
+      badge: null,
+    },
+    {
+      id: "feat-4",
+      slug: "alie-kovalam-soft-top-8-0",
+      category: "FOAMBOARDS",
+      name: "Kovalam Soft-Top 8'0\"",
+      priceInr: 24900,
+      priceUsd: 299,
+      imageUrl: "/images/placeholders/board-foam-fallback.svg",
+      badge: null,
+    },
+    {
+      id: "feat-5",
+      slug: "alie-cedar-single-fin-7-2",
+      category: "WOODEN",
+      name: "Cedar Single Fin 7'2\"",
+      priceInr: 56000,
+      priceUsd: 675,
+      imageUrl: "/images/placeholders/board-wooden-fallback.svg",
+      badge: "NEW",
+    },
+    {
+      id: "feat-6",
+      slug: "alie-bay-glider-6-4",
+      category: "FUNBOARDS",
+      name: "Bay Glider 6'4\"",
+      priceInr: 36500,
+      priceUsd: 440,
+      imageUrl: "/images/placeholders/board-fish-fallback.svg",
+      badge: null,
+    },
+  ],
+
+  accessoriesTeaser: [
+    {
+      id: "acc-1",
+      slug: "alie-fiberglass-keel-fins",
+      category: "FINS",
+      name: "Fiberglass Twin Keel Set",
+      priceInr: 5400,
+      priceUsd: 65,
+      imageUrl: "/images/placeholders/accessory-fallback.svg",
+    },
+    {
+      id: "acc-2",
+      slug: "alie-pro-comp-leash-6ft",
+      category: "LEASHES",
+      name: "Pro Comp Surf Leash 6'",
+      priceInr: 2200,
+      priceUsd: 28,
+      imageUrl: "/images/placeholders/accessory-fallback.svg",
+    },
+    {
+      id: "acc-3",
+      slug: "alie-thermal-day-bag",
+      category: "SURF BAGS",
+      name: "Thermal Day Travel Bag",
+      priceInr: 6800,
+      priceUsd: 82,
+      imageUrl: "/images/placeholders/accessory-fallback.svg",
+    },
+    {
+      id: "acc-4",
+      slug: "alie-tropical-base-wax-pack",
+      category: "WAX & TRACTION",
+      name: "Tropical Surf Wax (4-Pack)",
+      priceInr: 950,
+      priceUsd: 12,
+      imageUrl: "/images/placeholders/accessory-fallback.svg",
+    },
+  ],
+
+  brandStory: {
+    eyebrow: "About Us",
+    heading: "OUR STORY",
+    subheading: "Shaped by the Indian coastline, built for clean lines.",
+    body: "At Alie Surfboards, we blend coastal craftsmanship with modern hydrodynamics. Whether you are catching your first whitewater on a forgiving foam deck or trimming down the line on a hollow paulownia timber board, every shape is tested for durability, balance, and pure ocean stoke.",
+    ctaLabel: "More About Us",
+    ctaHref: "/about",
+    imageSrc: "/images/decorative/our-story-ocean.jpg",
+    imageAlt: "Surfer riding a clean turquoise ocean wave",
+  },
+};
